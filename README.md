@@ -53,10 +53,7 @@ nasa-neo-ingestion/
 ├── ingestion.py
 ├── .env
 ├── requirements.txt
-├── data/
-│   ├── raw/
-│   └── state/
-└── logs/
+
 ```
 
 ## Setup
