@@ -53,7 +53,8 @@ nasa-neo-ingestion/
 ├── ingestion.py
 ├── .env
 ├── requirements.txt
-
+|__ .gitignore
+|__ .env.example
 ```
 
 ## Setup
