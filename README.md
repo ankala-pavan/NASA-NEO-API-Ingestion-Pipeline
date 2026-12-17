@@ -1,9 +1,7 @@
 # NASA-NEO-API-Ingestion-Pipeline
 
 A Python-based data ingestion project that collects Near-Earth Object (NEO) data from NASA's public API and stores the raw responses locally in JSON format.
-
-Automated execution using 
-# Windows Task Scheduler.
+Automated execution using "Windows Task Scheduler".
 ## Features
 
 - API data retrieval using Python Requests.
